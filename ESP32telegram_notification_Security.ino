@@ -5,12 +5,12 @@
 #include <UniversalTelegramBot.h>
 
 /* ========= Wi-Fi ========= */
-const char* ssid     = "Realme12Pro";
-const char* password = "M@123456";
+const char* ssid     = "****************";
+const char* password = "***************";
 
 /* ========= Telegram ========= */
-#define BOTtoken  "8240587412:AAHmAZjHTPCCECP1MHfVFbEZlF5q7db7sV4"
-#define CHAT_ID   "5699329961"
+#define BOTtoken  "8240587412:AAHmAZjHTPCCECP**********"
+#define CHAT_ID   "56*********"
 WiFiClientSecure tgClient;
 UniversalTelegramBot bot(BOTtoken, tgClient);
 
