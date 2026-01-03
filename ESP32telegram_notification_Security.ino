@@ -15,7 +15,7 @@ WiFiClientSecure tgClient;
 UniversalTelegramBot bot(BOTtoken, tgClient);
 
 /* ========= ESP32-CAM URL ========= */
-const char* camURL = "http://10.224.96.53";
+const char* camURL = "http://10.224.96.53"; // change it as according to your Esp32 cam
 
 /* ========= Pins (Mukesh’s fixed config) ========= */
 #define PIR_PIN     4
